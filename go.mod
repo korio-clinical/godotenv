@@ -1,9 +1,7 @@
 module github.com/korio-clinical/godotenv/v4
 
-go 1.23.0
+go 1.26.0
 
-toolchain go1.23.2
+require github.com/spf13/afero v1.16.0
 
-require github.com/spf13/afero v1.14.0
-
-require golang.org/x/text v0.23.0 // indirect
+require golang.org/x/text v0.42.0 // indirect
